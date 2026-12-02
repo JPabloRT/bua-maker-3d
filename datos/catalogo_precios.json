@@ -280,6 +280,33 @@
       "personalizable": false,
       "activo_tienda_online": true,
       "fecha_registro": "2026-12-01"
+    },
+    {
+      "id": "PROD-016",
+      "nombre": "Mini clip para bolsas | Clip sellador de bolsas | Clip para bolsas de snacks",
+      "nombre_original": "Mini Bag Clip | Bag Sealing Clip | Snack Bag Clip",
+      "categoria": "Hogar / Accesorios",
+      "autor": "yekta",
+      "fuente": "MakerWorld",
+      "model_id": "2346974",
+      "profile_id": "2566192",
+      "url_modelo": "https://makerworld.com/es/models/2346974-mini-bag-clip-bag-sealing-clip-snack-bag-clip?from=search#profileId-2566192",
+      "imagen_local": "imagenes/productos/PROD-016_mini-clip-bolsas.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/USd2ad5648f0ed6c/design/90e8ad5362218437.jpg?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": 3,
+      "variantes": [
+        {
+          "nombre": "1 pieza",
+          "precio": 3
+        },
+        {
+          "nombre": "Docena (12 piezas)",
+          "precio": 30
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-01"
     }
   ]
 }
