@@ -1,0 +1,28 @@
+{
+  "negocio": {
+    "nombre": "Bua Maker 3D",
+    "moneda": "PESOS",
+    "simbolo_moneda": "$",
+    "logo_local": "imagenes/marca/logo_bua_maker_3d.jpg"
+  },
+  "identidad_visual": {
+    "estilo": "Kawaii / Pastel cálido",
+    "paleta_colores": {
+      "coral_pastel": "#FF8B7B",
+      "menta_pastel": "#9DECC9",
+      "azul_cielo": "#82D1FF",
+      "lila_pastel": "#C6A4F7",
+      "caramelo": "#C48A63",
+      "cafe_chocolate": "#4B241D",
+      "fondo_crema": "#FFFDF9",
+      "fondo_suave": "#FFF6F2"
+    }
+  },
+  "catalogo_visual": {
+    "titulo": "Bua Maker 3D",
+    "subtitulo": "Catálogo de Impresión 3D",
+    "nota_pie": "",
+    "contacto": "",
+    "productos_por_pagina": 6
+  }
+}

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bua Maker 3D — Catálogo y Tienda de Impresión 3D</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="web/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand">
+        <img id="brand-logo" src="imagenes/marca/logo_bua_maker_3d.jpg" alt="Bua Maker 3D" class="brand-logo" />
+        <div>
+          <span id="brand-name" class="brand-name">Bua Maker 3D</span>
+          <span class="brand-tag">Impresión 3D</span>
+        </div>
+      </a>
+
+      <div class="search-wrap">
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Buscar fidgets, llaveros, figuras..."
+          aria-label="Buscar productos"
+        />
+      </div>
+
+      <button id="open-cart-btn" class="cart-btn" type="button" aria-label="Abrir pedido">
+        <span>🛒 Mi Pedido</span>
+        <span id="cart-count" class="cart-badge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-card">
+        <div class="hero-logo-box">
+          <img src="imagenes/marca/logo_bua_maker_3d.jpg" alt="Logo Bua Maker 3D" />
+        </div>
+        <div class="hero-copy">
+          <span class="hero-pill">Catálogo Oficial · 2026</span>
+          <h1>Diseños 3D hechos con cariño y color</h1>
+          <p>
+            Explora nuestras figuras, fidgets clickers y llaveros personalizados. Elige tus favoritos, selecciona variantes y arma tu lista de pedido en segundos.
+          </p>
+          <div class="hero-swatches" aria-hidden="true">
+            <span class="swatch coral"></span>
+            <span class="swatch mint"></span>
+            <span class="swatch sky"></span>
+            <span class="swatch lilac"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls container">
+      <div id="category-filters" class="filter-pills" role="tablist" aria-label="Categorías"></div>
+      <div class="sort-wrap">
+        <label for="sort-select">Ordenar:</label>
+        <select id="sort-select">
+          <option value="default">Destacados</option>
+          <option value="price-asc">Menor precio</option>
+          <option value="price-desc">Mayor precio</option>
+          <option value="name-asc">Nombre A-Z</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="container">
+      <div id="results-meta" class="results-meta"></div>
+      <div id="products-grid" class="products-grid"></div>
+      <div id="empty-state" class="empty-state hidden">
+        <p>No encontramos modelos con ese filtro. Prueba limpiando la búsqueda.</p>
+        <button id="reset-filters-btn" class="btn-secondary" type="button">Ver todos los productos</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="imagenes/marca/logo_bua_maker_3d.jpg" alt="Bua Maker 3D" />
+        <span>Bua Maker 3D · Impresión 3D personalizada</span>
+      </div>
+      <span id="footer-count" class="footer-meta"></span>
+    </div>
+  </footer>
+
+  <!-- Modal Vista Rápida -->
+  <div id="product-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button id="close-modal-btn" class="close-btn" type="button" aria-label="Cerrar">✕</button>
+      <div class="modal-grid">
+        <div class="modal-img-wrap">
+          <img id="modal-img" src="" alt="" />
+        </div>
+        <div class="modal-body">
+          <span id="modal-code" class="code-pill"></span>
+          <h2 id="modal-title"></h2>
+          <p id="modal-cat" class="modal-cat"></p>
+          <p id="modal-note" class="modal-note hidden"></p>
+          <div id="modal-variants" class="variant-group"></div>
+          <div class="modal-bottom">
+            <div id="modal-price" class="modal-price"></div>
+            <button id="modal-add-btn" class="btn-primary" type="button">Agregar al pedido</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Drawer Carrito / Lista de Pedido -->
+  <div id="cart-backdrop" class="drawer-backdrop hidden"></div>
+  <aside id="cart-drawer" class="cart-drawer" aria-label="Resumen de pedido">
+    <div class="drawer-head">
+      <h2>🛒 Tu Pedido</h2>
+      <button id="close-cart-btn" class="close-btn" type="button" aria-label="Cerrar pedido">✕</button>
+    </div>
+
+    <div id="cart-items" class="cart-items"></div>
+
+    <div class="drawer-foot">
+      <div class="customer-fields">
+        <input id="customer-name" type="text" placeholder="Tu nombre (opcional)" />
+        <textarea id="customer-notes" rows="2" placeholder="Colores o detalles de personalización (ej. canción, foto, colores)..."></textarea>
+      </div>
+      <div class="total-row">
+        <span>Total estimado</span>
+        <strong id="cart-total">$0</strong>
+      </div>
+      <div class="drawer-actions">
+        <a id="whatsapp-btn" class="btn-whatsapp hidden" target="_blank" rel="noopener noreferrer">Enviar por WhatsApp</a>
+        <button id="screenshot-view-btn" class="btn-capture" type="button">📸 Ver ticket para captura</button>
+        <div class="drawer-actions-row">
+          <button id="copy-order-btn" class="btn-secondary" type="button">Copiar texto</button>
+          <button id="clear-cart-btn" class="btn-ghost" type="button">Vaciar lista</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Modal Ticket para Captura de Pantalla -->
+  <div id="ticket-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="ticket-heading">
+    <div class="ticket-shell">
+      <div class="ticket-toolbar">
+        <span class="ticket-hint">Toma captura de este recuadro para enviarnos tu pedido</span>
+        <button id="close-ticket-btn" class="close-btn ticket-close" type="button" aria-label="Cerrar vista de captura">✕</button>
+      </div>
+      <div id="ticket-card" class="ticket-card">
+        <div class="ticket-head">
+          <div class="ticket-brand">
+            <img src="imagenes/marca/logo_bua_maker_3d.jpg" alt="Bua Maker 3D" />
+            <div>
+              <h2 id="ticket-heading">Bua Maker 3D</h2>
+              <span>Resumen de Pedido</span>
+            </div>
+          </div>
+          <div id="ticket-meta" class="ticket-meta"></div>
+        </div>
+
+        <div id="ticket-items" class="ticket-items"></div>
+
+        <div id="ticket-extra" class="ticket-extra hidden"></div>
+
+        <div class="ticket-total-bar">
+          <span>Total estimado</span>
+          <strong id="ticket-total">$0</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="web/app.js"></script>
+</body>
+</html>

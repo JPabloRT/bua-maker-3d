@@ -1,0 +1,285 @@
+{
+  "productos": [
+    {
+      "id": "PROD-001",
+      "nombre": "Perro Border Collie Tejido",
+      "nombre_original": "Knitted Border Collie Dog",
+      "categoria": "Figuras / Decoración",
+      "autor": "Smoggy3D",
+      "fuente": "MakerWorld",
+      "model_id": "3037831",
+      "profile_id": "3416518",
+      "url_modelo": "https://makerworld.com/es/models/3037831-knitted-border-collie-dog?from=search#profileId-3416518",
+      "imagen_local": "imagenes/productos/PROD-001_perro-border-collie-tejido.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/USaae555772dfa1c/design/6719fa7950f80f28.jpg?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": 150,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 150
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-01"
+    },
+    {
+      "id": "PROD-002",
+      "nombre": "Llavero de Música con Foto Personalizable - Spotify y NFC",
+      "nombre_original": "Customizable Music Photo Keychain - Spotify & NFC",
+      "categoria": "Llaveros / Personalizados",
+      "autor": "BK-Projects",
+      "fuente": "MakerWorld",
+      "model_id": "2349093",
+      "profile_id": "2568915",
+      "url_modelo": "https://makerworld.com/es/models/2349093-customizable-music-photo-keychain-spotify-nfc?from=search#profileId-2568915",
+      "imagen_local": "imagenes/productos/PROD-002_llavero-musica-foto-spotify-nfc.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US1177a5dd52728b/design/57c3fbde39d71d11.jpg?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": 20,
+      "variantes": [
+        {
+          "nombre": "Sin NFC",
+          "precio": 20
+        },
+        {
+          "nombre": "Con NFC",
+          "precio": 25
+        }
+      ],
+      "personalizable": true,
+      "notas_personalizacion": "Incluye foto (aprox. 30x30mm), texto de canción/artista y opcionalmente etiqueta NFC (25mm).",
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-01"
+    },
+    {
+      "id": "PROD-003",
+      "nombre": "Estrella de Mar Traviesa! – Fidget con Chasquido",
+      "nombre_original": "Cheeky Starfish Clicker Fidget",
+      "categoria": "Fidgets / Juguetes",
+      "autor": "Lord Bucko",
+      "fuente": "MakerWorld",
+      "model_id": "3316581",
+      "profile_id": "3765709",
+      "url_modelo": "https://makerworld.com/es/models/3316581-cheeky-starfish-clicker-fidget?from=search#profileId-3765709",
+      "imagen_local": "imagenes/productos/PROD-003_estrella-mar-traviesa-fidget.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US222fe3017a4254/design/984f6cd9be7becab.png?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": 40,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 40
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-01"
+    },
+    {
+      "id": "PROD-004",
+      "nombre": "CLICKER DE PAPAS FRITAS",
+      "nombre_original": "French Fries Clicker",
+      "categoria": "Fidgets / Juguetes",
+      "autor": "AstroDex",
+      "fuente": "MakerWorld",
+      "model_id": "2383344",
+      "profile_id": "2610133",
+      "url_modelo": "https://makerworld.com/es/models/2383344-french-fries-clicker#profileId-2610133",
+      "imagen_local": "imagenes/productos/PROD-004_clicker-papas-fritas.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US567d22353801e9/design/9dbb8c823d7dffb3.png?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": 25,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 25
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-01"
+    },
+    {
+      "id": "PROD-005",
+      "nombre": "GTA VI - Colección de Llaveros Edición de Coleccionista",
+      "nombre_original": "GTA VI Keychain Collection Collector's Edition",
+      "categoria": "Llaveros / Coleccionables",
+      "autor": "Poneko 3D",
+      "fuente": "MakerWorld",
+      "model_id": "3682345",
+      "profile_id": "4228797",
+      "url_modelo": "https://makerworld.com/es/models/3682345-gta-vi-keychain-collection-collectors-edition?from=search#profileId-4228797",
+      "imagen_local": "imagenes/productos/PROD-005_gta-vi-llaveros-coleccion.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US64d18151f258d9/design/b3c389c124dbcd7b.png?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": 25,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 25
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-01"
+    },
+    {
+      "id": "PROD-006",
+      "nombre": "Porta Bálsamo Labial Florecitas Día de la Madre",
+      "nombre_original": "Little Flower Mother's Day Lipstick Balm Holder",
+      "categoria": "Accesorios / Regalos",
+      "autor": "Ana Teodoro :p",
+      "fuente": "MakerWorld",
+      "model_id": "2706365",
+      "profile_id": "2999389",
+      "url_modelo": "https://makerworld.com/es/models/2706365-little-flower-mother-s-day-lipstick-balm-holder?from=search#profileId-2999389",
+      "imagen_local": "imagenes/productos/PROD-006_porta-balsamo-florecitas.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US23a8a1f23a9c84/design/8546f96ed132b6bf.jpg?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": 40,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 40
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-01"
+    },
+    {
+      "id": "PROD-007",
+      "nombre": "Llavero antiestrés - clicker - cola - nueve botellas",
+      "nombre_original": "Keychain Fidget Toy Clicker Cola Nine Bottles",
+      "categoria": "Llaveros / Fidgets",
+      "autor": "QiNuoDIY",
+      "fuente": "MakerWorld",
+      "model_id": "3128631",
+      "profile_id": "3560959",
+      "url_modelo": "https://makerworld.com/es/models/3128631-keychain-fidget-toy-clicker-cola-nine-bottles#profileId-3560959",
+      "imagen_local": "imagenes/productos/PROD-007_llavero-clicker-cola-botellas.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US5b5eeb9ba94cfc/design/06255a19efeb5a8e.gif?x-oss-process=image/resize,w_1000/format,webp",
+      "precio_base": 30,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 30
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-01"
+    },
+    {
+      "id": "PROD-008",
+      "nombre": "Juguete antiestrés de interruptor de tecla Nube",
+      "nombre_original": "Key Switch Fidget Toy Cloud",
+      "categoria": "Fidgets / Juguetes",
+      "autor": "holyravioli",
+      "fuente": "MakerWorld",
+      "model_id": "2522733",
+      "profile_id": "2775508",
+      "url_modelo": "https://makerworld.com/es/models/2522733-key-switch-fidget-toy-cloud?from=search#profileId-2775508",
+      "imagen_local": "imagenes/productos/PROD-008_fidget-interruptor-nube.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US5f8aaa05d03021/design/dd8d356e8b6b0dcc.png?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": 25,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 25
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-01"
+    },
+    {
+      "id": "PROD-009",
+      "nombre": "Juguete cubo antiestrés: angular",
+      "nombre_original": "Fidget Cube Toy - Angled",
+      "categoria": "Fidgets / Juguetes",
+      "autor": "Austin Vojta",
+      "fuente": "MakerWorld",
+      "model_id": "65426",
+      "profile_id": "68764",
+      "url_modelo": "https://makerworld.com/es/models/65426-fidget-cube-toy-angled?from=search#profileId-68764",
+      "imagen_local": "imagenes/productos/PROD-009_cubo-antiestres-angular.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US9a6f7ab9cda059/design/2025-09-11_7ae60a50cbf4a8.png?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": 40,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 40
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-01"
+    },
+    {
+      "id": "PROD-010",
+      "nombre": "mini estrella antiestrés",
+      "nombre_original": "Mini Star Fidget",
+      "categoria": "Fidgets / Juguetes",
+      "autor": "ryder1128",
+      "fuente": "MakerWorld",
+      "model_id": "2518106",
+      "profile_id": "2769951",
+      "url_modelo": "https://makerworld.com/es/models/2518106-mini-star-fidget?from=search#profileId-2769951",
+      "imagen_local": "imagenes/productos/PROD-010_mini-estrella-antiestres.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US91341f3737f500/design/f38409ddacbc911b.webp?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": 30,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 30
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-01"
+    },
+    {
+      "id": "PROD-011",
+      "nombre": "Clicker de Taza de Chocolate Caliente – Juguete Fidget Mecánico",
+      "nombre_original": "Hot Cocoa Mug Clicker Mechanical Fidget Toy",
+      "categoria": "Fidgets / Juguetes",
+      "autor": "Layeroop",
+      "fuente": "MakerWorld",
+      "model_id": "3485407",
+      "profile_id": "3980072",
+      "url_modelo": "https://makerworld.com/es/models/3485407-hot-cocoa-mug-clicker-mechanical-fidget-toy?from=search#profileId-3980072",
+      "imagen_local": "imagenes/productos/PROD-011_clicker-taza-chocolate-caliente.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US1d7012588758e9/design/4d26f0a9b7f32a01.png?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": 30,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 30
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-01"
+    },
+    {
+      "id": "PROD-012",
+      "nombre": "Disfraz de árbol de Navidad de Pikachu (totalmente desmontable, sin necesidad de AMS)",
+      "nombre_original": "Pikachu Christmas Tree Costume (Fully Disassembled)",
+      "categoria": "Figuras / Temporada",
+      "autor": "嘎嘎",
+      "fuente": "MakerWorld",
+      "model_id": "2094499",
+      "profile_id": "2264472",
+      "url_modelo": "https://makerworld.com/es/models/2094499-pikachu-christmas-tree-costume-fully-disassembled?from=search#profileId-2264472",
+      "imagen_local": "imagenes/productos/PROD-012_pikachu-arbol-navidad.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US937bf09a595b47/design/2025-12-08_9f6f8666d4ade8.jpg?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": 150,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 150
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-01"
+    }
+  ]
+}
