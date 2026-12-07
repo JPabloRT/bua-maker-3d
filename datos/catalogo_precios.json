@@ -110,7 +110,8 @@
       "imagen_local": "imagenes/productos/PROD-005_gta-vi-llaveros-coleccion.webp",
       "imagenes_galeria": [
         "imagenes/productos/PROD-005_gta-vi-llaveros-coleccion.webp",
-        "imagenes/productos/PROD-005_gta-vi-llaveros-real-02.jpg"
+        "imagenes/productos/PROD-005_gta-vi-llaveros-real-02.jpg",
+        "imagenes/productos/PROD-005_gta-vi-llaveros-real-03.jpg"
       ],
       "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US64d18151f258d9/design/b3c389c124dbcd7b.png?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 25,
@@ -134,7 +135,7 @@
       "model_id": "2706365",
       "profile_id": "2999389",
       "url_modelo": "https://makerworld.com/es/models/2706365-little-flower-mother-s-day-lipstick-balm-holder?from=search#profileId-2999389",
-      "imagen_local": "imagenes/productos/PROD-006_porta-balsamo-florecitas.webp",
+      "imagen_local": "imagenes/productos/PROD-006_porta-balsamo-florecitas.jpg",
       "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US23a8a1f23a9c84/design/8546f96ed132b6bf.jpg?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 40,
       "variantes": [
@@ -180,7 +181,7 @@
       "model_id": "2522733",
       "profile_id": "2775508",
       "url_modelo": "https://makerworld.com/es/models/2522733-key-switch-fidget-toy-cloud?from=search#profileId-2775508",
-      "imagen_local": "imagenes/productos/PROD-008_fidget-interruptor-nube.webp",
+      "imagen_local": "imagenes/productos/PROD-008_fidget-interruptor-nube.jpg",
       "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US5f8aaa05d03021/design/dd8d356e8b6b0dcc.png?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 25,
       "variantes": [
@@ -513,6 +514,19 @@
       "categoria": "Decoración / Temporada",
       "fuente": "Foto propia (Bua Maker 3D)",
       "imagen_local": "imagenes/productos/PROD-021_esferas-kuromi.jpg",
+      "precio_base": null,
+      "precio_estado": "pendiente_cotizar",
+      "variantes": [],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-06"
+    },
+    {
+      "id": "PROD-022",
+      "nombre": "Santa Claus Bordado",
+      "categoria": "Figuras / Temporada",
+      "fuente": "Foto propia (Bua Maker 3D)",
+      "imagen_local": "imagenes/productos/PROD-022_santa-claus-bordado.jpg",
       "precio_base": null,
       "precio_estado": "pendiente_cotizar",
       "variantes": [],
