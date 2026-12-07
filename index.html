@@ -79,6 +79,28 @@
         <button id="reset-filters-btn" class="btn-secondary" type="button">Ver todos los productos</button>
       </div>
     </section>
+
+    <section class="container quote-section" aria-labelledby="quote-heading">
+      <div class="quote-banner">
+        <div class="quote-copy">
+          <span class="quote-pill">Diseños Personalizados · Cotizaciones</span>
+          <h2 id="quote-heading">¿Tienes un diseño en mente o te gustaría cotizar algún producto?</h2>
+          <p>
+            Cuéntanos tu idea, compártenos una imagen de referencia o el enlace del modelo que te gustó y con gusto te lo cotizamos en tus colores favoritos.
+          </p>
+          <div class="quote-features">
+            <span class="q-chip q-coral">🎨 Colores a tu gusto</span>
+            <span class="q-chip q-mint">🔗 Con enlace o idea</span>
+            <span class="q-chip q-sky">💬 Cotización sin compromiso</span>
+          </div>
+        </div>
+        <div class="quote-actions-box">
+          <button id="open-quote-btn" class="btn-quote-cta" type="button">✨ Solicitar cotización</button>
+          <div id="social-contact-links" class="social-links hidden"></div>
+          <span class="quote-mini-note">Arma tu tarjeta de cotización y mándanos captura por mensaje.</span>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -170,6 +192,55 @@
         <div class="ticket-total-bar">
           <span>Total estimado</span>
           <strong id="ticket-total">$0</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Solicitud de Cotización -->
+  <div id="quote-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="quote-modal-title">
+    <div class="ticket-shell">
+      <div class="ticket-toolbar">
+        <span class="ticket-hint">Llena tus datos y toma captura para enviarnos tu idea</span>
+        <button id="close-quote-btn" class="close-btn ticket-close" type="button" aria-label="Cerrar cotización">✕</button>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">
+          <div class="ticket-brand">
+            <img src="imagenes/marca/logo_bua_maker_3d.jpg" alt="Bua Maker 3D" />
+            <div>
+              <h2 id="quote-modal-title">Bua Maker 3D</h2>
+              <span>Cotización Personalizada</span>
+            </div>
+          </div>
+          <span class="code-pill">A medida</span>
+        </div>
+
+        <form id="quote-form" class="quote-form">
+          <label class="q-field">
+            <span>Tu nombre</span>
+            <input id="quote-name" type="text" placeholder="Ej. Mariana" />
+          </label>
+          <label class="q-field">
+            <span>¿Qué modelo o idea quieres cotizar?</span>
+            <textarea id="quote-idea" rows="3" placeholder="Nombre del producto, descripción de tu idea o pega el enlace del modelo..."></textarea>
+          </label>
+          <label class="q-field">
+            <span>Colores, tamaño o detalles</span>
+            <input id="quote-details" type="text" placeholder="Ej. Rosa pastel y blanco, tamaño llavero o 15 cm" />
+          </label>
+        </form>
+
+        <div id="quote-preview-card" class="quote-preview-card hidden">
+          <div class="qp-row"><strong>Cliente:</strong> <span id="qp-name"></span></div>
+          <div class="qp-row"><strong>Diseño / Producto:</strong> <span id="qp-idea"></span></div>
+          <div class="qp-row" id="qp-details-wrap"><strong>Detalles / Colores:</strong> <span id="qp-details"></span></div>
+        </div>
+
+        <div class="quote-modal-btns">
+          <button id="toggle-quote-preview-btn" class="btn-capture" type="button">📸 Ver limpio para captura</button>
+          <button id="copy-quote-btn" class="btn-secondary" type="button">Copiar texto</button>
+          <a id="quote-wa-btn" class="btn-whatsapp hidden" target="_blank" rel="noopener noreferrer">Enviar por WhatsApp</a>
         </div>
       </div>
     </div>

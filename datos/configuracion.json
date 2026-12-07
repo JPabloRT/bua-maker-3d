@@ -3,7 +3,10 @@
     "nombre": "Bua Maker 3D",
     "moneda": "PESOS",
     "simbolo_moneda": "$",
-    "logo_local": "imagenes/marca/logo_bua_maker_3d.jpg"
+    "logo_local": "imagenes/marca/logo_bua_maker_3d.jpg",
+    "whatsapp": "",
+    "instagram": "",
+    "facebook": ""
   },
   "identidad_visual": {
     "estilo": "Kawaii / Pastel cálido",

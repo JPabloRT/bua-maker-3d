@@ -122,7 +122,7 @@
     },
     {
       "id": "PROD-006",
-      "nombre": "Porta Bálsamo Labial Florecitas Día de la Madre",
+      "nombre": "Porta Bálsamo Labial Florecitas",
       "nombre_original": "Little Flower Mother's Day Lipstick Balm Holder",
       "categoria": "Accesorios / Regalos",
       "autor": "Ana Teodoro :p",
@@ -260,7 +260,7 @@
     },
     {
       "id": "PROD-012",
-      "nombre": "Disfraz de árbol de Navidad de Pikachu (totalmente desmontable, sin necesidad de AMS)",
+      "nombre": "Disfraz de árbol de Navidad de Pikachu",
       "nombre_original": "Pikachu Christmas Tree Costume (Fully Disassembled)",
       "categoria": "Figuras / Temporada",
       "autor": "嘎嘎",
@@ -277,6 +277,111 @@
           "precio": 150
         }
       ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-01"
+    },
+    {
+      "id": "PROD-013",
+      "nombre": "Almohadilla antiestrés de malla flexible (Impresión en su lugar)",
+      "nombre_original": "Flexible Mesh Fidget Pad (Print-in-Place)",
+      "categoria": "Fidgets / Juguetes",
+      "autor": "Creonic Lab",
+      "fuente": "MakerWorld",
+      "model_id": "2629018",
+      "profile_id": "2915738",
+      "url_modelo": "https://makerworld.com/es/models/2629018-flexible-mesh-fidget-pad-print-in-place?from=search#profileId-2915738",
+      "imagen_local": "imagenes/productos/PROD-013_almohadilla-malla-flexible.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US46689f00d95cea/design/2bf4375af434201f.png?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": null,
+      "precio_estado": "pendiente_cotizar",
+      "variantes": [],
+      "especificaciones_impresion": {
+        "perfil": "Tamaño pequeño - 68x68x3.6 mm",
+        "tiempo_estimado_min": 38,
+        "peso_estimado_g": 9,
+        "material": "PLA",
+        "boquilla": "0.4mm",
+        "otros_perfiles_visibles": [
+          {
+            "nombre": "Tamaño mediano - 140x140x3.7 mm",
+            "tiempo_estimado": "2.7 h"
+          },
+          {
+            "nombre": "Tamaño Grande - 173x173x3.7 mm",
+            "tiempo_estimado": "4.8 h"
+          }
+        ]
+      },
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-01"
+    },
+    {
+      "id": "PROD-014",
+      "nombre": "Adornos para árbol de Navidad | 12 diseños",
+      "nombre_original": "Christmas Tree Ornaments | 12 Designs",
+      "categoria": "Decoración / Temporada",
+      "autor": "Nonita",
+      "fuente": "MakerWorld",
+      "model_id": "3495260",
+      "profile_id": "3992254",
+      "url_modelo": "https://makerworld.com/es/models/3495260-christmas-tree-ornaments-12-designs#profileId-3992254",
+      "imagen_local": "imagenes/productos/PROD-014_adornos-arbol-navidad-12-disenos.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US721c1f3e47920d/design/8d7890cba997c72b.png?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": null,
+      "precio_estado": "pendiente_cotizar",
+      "variantes": [],
+      "especificaciones_impresion": {
+        "perfil": "0.2mm capa, 2 paredes, 15% de relleno (12 diseños en 1 placa)",
+        "tiempo_estimado": "1.7 h",
+        "peso_estimado_g": 40,
+        "detalle_peso": "29 g + 11 g (bicolor)",
+        "material": "PLA",
+        "boquilla": "0.4mm",
+        "otros_perfiles_visibles": [
+          {
+            "nombre": "3 mm y pausa para cambio de color 0.2mm capa, 2 paredes, 15% de relleno",
+            "tiempo_estimado": "1.9 h"
+          }
+        ]
+      },
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-01"
+    },
+    {
+      "id": "PROD-015",
+      "nombre": "Tejido Satisfactorio",
+      "nombre_original": "Satisfying Fabric",
+      "categoria": "Fidgets / Juguetes",
+      "autor": "Caleb Wride",
+      "fuente": "MakerWorld",
+      "model_id": "961340",
+      "profile_id": "931338",
+      "url_modelo": "https://makerworld.com/es/models/961340-satisfying-fabric?from=recommend#profileId-931338",
+      "imagen_local": "imagenes/productos/PROD-015_tejido-satisfactorio.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US51fde9c5da3b00/design/2025-01-06_f47e2eda8f29f.jpg?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": null,
+      "precio_estado": "pendiente_cotizar",
+      "variantes": [],
+      "especificaciones_impresion": {
+        "perfil": "0,1 mm de capa, 2 paredes, 15% de relleno",
+        "tiempo_estimado": "4.7 h",
+        "peso_estimado_g": 48,
+        "material": "PLA",
+        "boquilla": "0.4mm",
+        "otros_perfiles_visibles": [
+          {
+            "nombre": "Versión de prueba más pequeña",
+            "tiempo_estimado": "1.1 h"
+          },
+          {
+            "nombre": "Tamaño Mediano (100mm)",
+            "tiempo_estimado": "2.6 h"
+          }
+        ]
+      },
       "personalizable": false,
       "activo_tienda_online": true,
       "fecha_registro": "2026-12-01"
@@ -307,6 +412,70 @@
       "personalizable": false,
       "activo_tienda_online": true,
       "fecha_registro": "2026-12-01"
+    },
+    {
+      "id": "PROD-017",
+      "nombre": "Esferas Hello Kitty Personalizadas",
+      "categoria": "Decoración / Temporada",
+      "fuente": "Foto propia (Bua Maker 3D)",
+      "imagen_local": "imagenes/productos/PROD-017_esferas-hello-kitty-personalizadas.webp",
+      "precio_base": null,
+      "precio_estado": "pendiente_cotizar",
+      "variantes": [],
+      "personalizable": true,
+      "notas_personalizacion": "Esfera navideña Hello Kitty personalizable.",
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-06"
+    },
+    {
+      "id": "PROD-018",
+      "nombre": "Colección de anillos giratorios",
+      "nombre_original": "Fidget Spinner Ring Collection",
+      "categoria": "Fidgets / Accesorios",
+      "autor": "bradpaiva",
+      "fuente": "MakerWorld",
+      "model_id": "1031049",
+      "profile_id": "1013906",
+      "url_modelo": "https://makerworld.com/es/models/1031049-fidget-spinner-ring-collection?from=search#profileId-1013906",
+      "imagen_local": "imagenes/productos/PROD-018_coleccion-anillos-giratorios.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US97ffbf58845ee1/design/2025-01-23_aa1721785fcf.jpg?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": null,
+      "precio_estado": "pendiente_cotizar",
+      "variantes": [],
+      "especificaciones_impresion": {
+        "perfil": "Sirius (11 placas)",
+        "tiempo_estimado": "2.9 h",
+        "peso_estimado_g": 32,
+        "detalle_peso": "12 g + 20 g (bicolor)",
+        "material": "PLA",
+        "boquilla": "0.4mm",
+        "otros_perfiles_visibles": [
+          {
+            "nombre": "Polaris A1 (11 placas)",
+            "tiempo_estimado": "3.5 h"
+          },
+          {
+            "nombre": "Rigel (11 placas)",
+            "tiempo_estimado": "2.8 h"
+          }
+        ]
+      },
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-06"
+    },
+    {
+      "id": "PROD-019",
+      "nombre": "Joyero / Exhibidor de Llaveros y Pulseras (2 niveles)",
+      "categoria": "Hogar / Accesorios",
+      "fuente": "Foto propia (Bua Maker 3D)",
+      "imagen_local": "imagenes/productos/PROD-019_joyero.jpg",
+      "precio_base": null,
+      "precio_estado": "pendiente_cotizar",
+      "variantes": [],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-06"
     }
   ]
 }

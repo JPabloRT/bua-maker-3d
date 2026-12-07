@@ -40,6 +40,22 @@ const els = {
   ticketItems: document.getElementById("ticket-items"),
   ticketExtra: document.getElementById("ticket-extra"),
   ticketTotal: document.getElementById("ticket-total"),
+  openQuoteBtn: document.getElementById("open-quote-btn"),
+  socialLinks: document.getElementById("social-contact-links"),
+  quoteModal: document.getElementById("quote-modal"),
+  closeQuoteBtn: document.getElementById("close-quote-btn"),
+  quoteForm: document.getElementById("quote-form"),
+  quoteName: document.getElementById("quote-name"),
+  quoteIdea: document.getElementById("quote-idea"),
+  quoteDetails: document.getElementById("quote-details"),
+  quotePreviewCard: document.getElementById("quote-preview-card"),
+  qpName: document.getElementById("qp-name"),
+  qpIdea: document.getElementById("qp-idea"),
+  qpDetailsWrap: document.getElementById("qp-details-wrap"),
+  qpDetails: document.getElementById("qp-details"),
+  toggleQuotePreviewBtn: document.getElementById("toggle-quote-preview-btn"),
+  copyQuoteBtn: document.getElementById("copy-quote-btn"),
+  quoteWaBtn: document.getElementById("quote-wa-btn"),
   modal: document.getElementById("product-modal"),
   closeModalBtn: document.getElementById("close-modal-btn"),
   modalImg: document.getElementById("modal-img"),
@@ -67,9 +83,34 @@ function getMainCategory(catStr) {
 function getActiveVariant(product) {
   const vars = product.variantes && product.variantes.length
     ? product.variantes
-    : [{ nombre: "Estándar", precio: product.precio_base || 0 }];
+    : [{ nombre: "Estándar", precio: product.precio_base ?? null }];
   const idx = state.selectedVariants[product.id] ?? 0;
   return vars[idx] || vars[0];
+}
+
+function formatPriceLabel(precio) {
+  return precio === null || precio === undefined ? "Por cotizar" : `${state.symbol}${precio}`;
+}
+
+function getCartSummary() {
+  let total = 0;
+  let hasUnpriced = false;
+  let count = 0;
+  state.cart.forEach((item) => {
+    count += item.qty;
+    if (item.precio === null || item.precio === undefined) {
+      hasUnpriced = true;
+    } else {
+      total += item.precio * item.qty;
+    }
+  });
+  let totalLabel = `${state.symbol}${total}`;
+  if (hasUnpriced && total > 0) {
+    totalLabel = `${state.symbol}${total} + por cotizar`;
+  } else if (hasUnpriced) {
+    totalLabel = "Por cotizar";
+  }
+  return { count, total, hasUnpriced, totalLabel };
 }
 
 function getFilteredProducts() {
@@ -87,9 +128,9 @@ function getFilteredProducts() {
   });
 
   if (state.sort === "price-asc") {
-    list = [...list].sort((a, b) => (a.precio_base || 0) - (b.precio_base || 0));
+    list = [...list].sort((a, b) => (a.precio_base ?? Infinity) - (b.precio_base ?? Infinity));
   } else if (state.sort === "price-desc") {
-    list = [...list].sort((a, b) => (b.precio_base || 0) - (a.precio_base || 0));
+    list = [...list].sort((a, b) => (b.precio_base ?? -1) - (a.precio_base ?? -1));
   } else if (state.sort === "name-asc") {
     list = [...list].sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
   }
@@ -177,8 +218,9 @@ function renderProducts() {
     foot.className = "card-foot";
 
     const priceEl = document.createElement("span");
-    priceEl.className = "price-badge";
-    priceEl.textContent = `${state.symbol}${activeVar.precio}`;
+    const isQuote = activeVar.precio === null || activeVar.precio === undefined;
+    priceEl.className = "price-badge" + (isQuote ? " price-quote" : "");
+    priceEl.textContent = formatPriceLabel(activeVar.precio);
 
     const addBtn = document.createElement("button");
     addBtn.type = "button";
@@ -219,7 +261,7 @@ function renderModalVariantState() {
   const p = state.modalProduct;
   if (!p) return;
   const activeVar = getActiveVariant(p);
-  els.modalPrice.textContent = `${state.symbol}${activeVar.precio}`;
+  els.modalPrice.textContent = formatPriceLabel(activeVar.precio);
   els.modalVariants.innerHTML = "";
 
   if (p.variantes && p.variantes.length > 1) {
@@ -267,10 +309,12 @@ function buildOrderText() {
   const lines = [`Hola *${state.config?.negocio?.nombre || "Bua Maker 3D"}*, quiero pedir:`];
   state.cart.forEach((item) => {
     const varLabel = item.variante && item.variante !== "Estándar" ? ` (${item.variante})` : "";
-    lines.push(`- ${item.qty}x ${item.id} ${item.nombre}${varLabel} — ${state.symbol}${item.precio * item.qty}`);
+    const subTxt = item.precio === null || item.precio === undefined ? "Por cotizar" : `${state.symbol}${item.precio * item.qty}`;
+    lines.push(`- ${item.qty}x ${item.id} ${item.nombre}${varLabel} — ${subTxt}`);
   });
-  const total = state.cart.reduce((sum, i) => sum + i.precio * i.qty, 0);
-  lines.push(`*Total estimado:* ${state.symbol}${total} ${state.config?.negocio?.moneda || "pesos"}`);
+  const { total, hasUnpriced, totalLabel } = getCartSummary();
+  const moneda = hasUnpriced && total === 0 ? "" : ` ${state.config?.negocio?.moneda || "pesos"}`;
+  lines.push(`*Total estimado:* ${totalLabel}${moneda}`);
   const cname = els.customerName.value.trim();
   const cnotes = els.customerNotes.value.trim();
   if (cname) lines.push(`Nombre: ${cname}`);
@@ -279,10 +323,9 @@ function buildOrderText() {
 }
 
 function renderCart() {
-  const count = state.cart.reduce((s, i) => s + i.qty, 0);
-  const total = state.cart.reduce((s, i) => s + i.precio * i.qty, 0);
+  const { count, totalLabel } = getCartSummary();
   els.cartCount.textContent = count;
-  els.cartTotal.textContent = `${state.symbol}${total}`;
+  els.cartTotal.textContent = totalLabel;
   els.cartItems.innerHTML = "";
 
   if (!state.cart.length) {
@@ -295,19 +338,21 @@ function renderCart() {
     const row = document.createElement("div");
     row.className = "cart-row";
     const varTxt = item.variante !== "Estándar" ? ` · ${item.variante}` : "";
+    const unitTxt = item.precio === null || item.precio === undefined ? "Por cotizar" : `${state.symbol}${item.precio} c/u`;
+    const subTxt = item.precio === null || item.precio === undefined ? "Por cotizar" : `${state.symbol}${item.precio * item.qty}`;
     row.innerHTML = `
       <img src="${item.imagen}" alt="${item.nombre}" />
       <div class="cart-row-info">
         <span class="cart-row-code">${item.id}${varTxt}</span>
         <div class="cart-row-title">${item.nombre}</div>
-        <div class="cart-row-sub">${state.symbol}${item.precio} c/u</div>
+        <div class="cart-row-sub">${unitTxt}</div>
         <div class="cart-row-bottom">
           <div class="qty-ctrl">
             <button type="button" data-act="dec">−</button>
             <span>${item.qty}</span>
             <button type="button" data-act="inc">+</button>
           </div>
-          <span class="cart-row-subtotal">${state.symbol}${item.precio * item.qty}</span>
+          <span class="cart-row-subtotal">${subTxt}</span>
         </div>
       </div>
     `;
@@ -342,8 +387,7 @@ function openTicketModal() {
     showToast("Agrega al menos un modelo primero");
     return;
   }
-  const totalCount = state.cart.reduce((s, i) => s + i.qty, 0);
-  const total = state.cart.reduce((s, i) => s + i.precio * i.qty, 0);
+  const { count: totalCount, total, hasUnpriced, totalLabel } = getCartSummary();
   const now = new Date().toLocaleDateString("es-MX", { day: "2-digit", month: "short", year: "numeric" });
 
   els.ticketMeta.innerHTML = `${now}<br/>${totalCount} ${totalCount === 1 ? "pieza" : "piezas"}`;
@@ -355,6 +399,9 @@ function openTicketModal() {
     const varBadge = item.variante !== "Estándar"
       ? `<span class="ticket-var-pill">${item.variante}</span>`
       : "";
+    const isUnpriced = item.precio === null || item.precio === undefined;
+    const qtyTxt = isUnpriced ? `Cantidad: ${item.qty} · Por cotizar` : `Cantidad: ${item.qty} × ${state.symbol}${item.precio}`;
+    const subTxt = isUnpriced ? "Por cotizar" : `${state.symbol}${item.precio * item.qty}`;
     card.innerHTML = `
       <img src="${item.imagen}" alt="${item.nombre}" />
       <div class="ticket-item-body">
@@ -364,8 +411,8 @@ function openTicketModal() {
         </div>
         <div class="ticket-item-name">${item.nombre}</div>
         <div class="ticket-item-foot">
-          <span class="ticket-item-qty">Cantidad: ${item.qty} × ${state.symbol}${item.precio}</span>
-          <span class="ticket-item-price">${state.symbol}${item.precio * item.qty}</span>
+          <span class="ticket-item-qty">${qtyTxt}</span>
+          <span class="ticket-item-price">${subTxt}</span>
         </div>
       </div>
     `;
@@ -395,13 +442,80 @@ function openTicketModal() {
     els.ticketExtra.classList.add("hidden");
   }
 
-  els.ticketTotal.textContent = `${state.symbol}${total} ${state.config?.negocio?.moneda || ""}`.trim();
+  const moneda = hasUnpriced && total === 0 ? "" : ` ${state.config?.negocio?.moneda || ""}`;
+  els.ticketTotal.textContent = `${totalLabel}${moneda}`.trim();
   toggleCart(false);
   els.ticketModal.classList.remove("hidden");
 }
 
 function closeTicketModal() {
   els.ticketModal.classList.add("hidden");
+}
+
+function buildQuoteText() {
+  const name = els.quoteName.value.trim();
+  const idea = els.quoteIdea.value.trim();
+  const details = els.quoteDetails.value.trim();
+  const lines = [`Hola *${state.config?.negocio?.nombre || "Bua Maker 3D"}*, me gustaría cotizar:`];
+  if (idea) lines.push(`- Diseño / producto: ${idea}`);
+  if (details) lines.push(`- Colores / detalles: ${details}`);
+  if (name) lines.push(`- Mi nombre: ${name}`);
+  return lines.join("\n");
+}
+
+function updateQuoteContacts() {
+  const neg = state.config?.negocio || {};
+  const waPhone = (neg.whatsapp || "").replace(/\D/g, "");
+  if (waPhone) {
+    els.quoteWaBtn.href = `https://wa.me/${waPhone}?text=${encodeURIComponent(buildQuoteText())}`;
+    els.quoteWaBtn.classList.remove("hidden");
+  } else {
+    els.quoteWaBtn.classList.add("hidden");
+  }
+}
+
+function renderSocialLinks() {
+  const neg = state.config?.negocio || {};
+  const links = [];
+  const waPhone = (neg.whatsapp || "").replace(/\D/g, "");
+  if (waPhone) links.push({ label: "WhatsApp", href: `https://wa.me/${waPhone}` });
+  if (neg.instagram) {
+    const ig = neg.instagram.startsWith("http")
+      ? neg.instagram
+      : `https://instagram.com/${neg.instagram.replace(/^@/, "")}`;
+    links.push({ label: "Instagram", href: ig });
+  }
+  if (neg.facebook) {
+    const fb = neg.facebook.startsWith("http") ? neg.facebook : `https://facebook.com/${neg.facebook}`;
+    links.push({ label: "Facebook", href: fb });
+  }
+  els.socialLinks.innerHTML = "";
+  if (links.length) {
+    links.forEach((l) => {
+      const a = document.createElement("a");
+      a.className = "social-pill";
+      a.href = l.href;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.textContent = l.label;
+      els.socialLinks.appendChild(a);
+    });
+    els.socialLinks.classList.remove("hidden");
+  } else {
+    els.socialLinks.classList.add("hidden");
+  }
+}
+
+function openQuoteModal() {
+  els.quoteForm.classList.remove("hidden");
+  els.quotePreviewCard.classList.add("hidden");
+  els.toggleQuotePreviewBtn.textContent = "📸 Ver limpio para captura";
+  updateQuoteContacts();
+  els.quoteModal.classList.remove("hidden");
+}
+
+function closeQuoteModal() {
+  els.quoteModal.classList.add("hidden");
 }
 
 async function init() {
@@ -417,9 +531,10 @@ async function init() {
     if (state.config?.negocio?.nombre) {
       els.brandName.textContent = state.config.negocio.nombre;
     }
-    state.products = (cat.productos || []).filter((p) => p.activo_tienda_online && p.precio_base !== null);
+    state.products = (cat.productos || []).filter((p) => p.activo_tienda_online);
 
     els.footerCount.textContent = `${state.products.length} diseños en catálogo`;
+    renderSocialLinks();
     renderCategories();
     renderProducts();
     renderCart();
@@ -466,6 +581,49 @@ els.closeTicketBtn.addEventListener("click", closeTicketModal);
 els.ticketModal.addEventListener("click", (e) => {
   if (e.target === els.ticketModal) closeTicketModal();
 });
+els.openQuoteBtn.addEventListener("click", openQuoteModal);
+els.closeQuoteBtn.addEventListener("click", closeQuoteModal);
+els.quoteModal.addEventListener("click", (e) => {
+  if (e.target === els.quoteModal) closeQuoteModal();
+});
+els.toggleQuotePreviewBtn.addEventListener("click", () => {
+  const isShowingPreview = !els.quotePreviewCard.classList.contains("hidden");
+  if (!isShowingPreview) {
+    const idea = els.quoteIdea.value.trim();
+    if (!idea) {
+      showToast("Escribe primero qué diseño o producto quieres cotizar");
+      return;
+    }
+    const name = els.quoteName.value.trim();
+    const details = els.quoteDetails.value.trim();
+    els.qpName.textContent = name || "Sin especificar";
+    els.qpIdea.textContent = idea;
+    if (details) {
+      els.qpDetails.textContent = details;
+      els.qpDetailsWrap.classList.remove("hidden");
+    } else {
+      els.qpDetailsWrap.classList.add("hidden");
+    }
+    els.quoteForm.classList.add("hidden");
+    els.quotePreviewCard.classList.remove("hidden");
+    els.toggleQuotePreviewBtn.textContent = "✏️ Editar datos";
+  } else {
+    els.quoteForm.classList.remove("hidden");
+    els.quotePreviewCard.classList.add("hidden");
+    els.toggleQuotePreviewBtn.textContent = "📸 Ver limpio para captura";
+  }
+});
+els.copyQuoteBtn.addEventListener("click", async () => {
+  if (!els.quoteIdea.value.trim()) {
+    showToast("Escribe primero qué diseño o producto quieres cotizar");
+    return;
+  }
+  await navigator.clipboard.writeText(buildQuoteText());
+  showToast("Texto de cotización copiado");
+});
+[els.quoteName, els.quoteIdea, els.quoteDetails].forEach((el) =>
+  el.addEventListener("input", updateQuoteContacts)
+);
 els.copyOrderBtn.addEventListener("click", async () => {
   if (!state.cart.length) {
     showToast("Agrega al menos un modelo primero");
