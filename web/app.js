@@ -59,6 +59,7 @@ const els = {
   modal: document.getElementById("product-modal"),
   closeModalBtn: document.getElementById("close-modal-btn"),
   modalImg: document.getElementById("modal-img"),
+  modalThumbs: document.getElementById("modal-thumbs"),
   modalCode: document.getElementById("modal-code"),
   modalTitle: document.getElementById("modal-title"),
   modalCat: document.getElementById("modal-cat"),
@@ -173,9 +174,13 @@ function renderProducts() {
     const imgBtn = document.createElement("button");
     imgBtn.type = "button";
     imgBtn.className = "card-img-btn";
+    const gallery = Array.isArray(p.imagenes_galeria) && p.imagenes_galeria.length > 1
+      ? p.imagenes_galeria
+      : null;
     imgBtn.innerHTML = `
       <img src="${p.imagen_local}" alt="${p.nombre}" loading="lazy" />
       ${p.personalizable ? '<span class="card-pers">Personalizable</span>' : ""}
+      ${gallery ? `<span class="card-photos">📷 ${gallery.length} fotos</span>` : ""}
     `;
     imgBtn.addEventListener("click", () => openModal(p));
 
@@ -240,8 +245,30 @@ function renderProducts() {
 
 function openModal(product) {
   state.modalProduct = product;
-  els.modalImg.src = product.imagen_local;
+  const gallery = Array.isArray(product.imagenes_galeria) && product.imagenes_galeria.length > 1
+    ? product.imagenes_galeria
+    : [product.imagen_local];
+  els.modalImg.src = gallery[0];
   els.modalImg.alt = product.nombre;
+  els.modalThumbs.innerHTML = "";
+  if (gallery.length > 1) {
+    gallery.forEach((src, idx) => {
+      const tb = document.createElement("button");
+      tb.type = "button";
+      tb.className = "modal-thumb" + (idx === 0 ? " active" : "");
+      tb.innerHTML = `<img src="${src}" alt="${product.nombre} (${idx + 1})" />`;
+      tb.addEventListener("click", () => {
+        els.modalImg.src = src;
+        els.modalThumbs.querySelectorAll(".modal-thumb").forEach((el) => el.classList.remove("active"));
+        tb.classList.add("active");
+      });
+      els.modalThumbs.appendChild(tb);
+    });
+    els.modalThumbs.classList.remove("hidden");
+  } else {
+    els.modalThumbs.classList.add("hidden");
+  }
+
   els.modalCode.textContent = product.id;
   els.modalTitle.textContent = product.nombre;
   els.modalCat.textContent = product.categoria || "";

@@ -61,7 +61,7 @@
       "model_id": "3316581",
       "profile_id": "3765709",
       "url_modelo": "https://makerworld.com/es/models/3316581-cheeky-starfish-clicker-fidget?from=search#profileId-3765709",
-      "imagen_local": "imagenes/productos/PROD-003_estrella-mar-traviesa-fidget.webp",
+      "imagen_local": "imagenes/productos/PROD-003_estrella-mar-traviesa-fidget.jpg",
       "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US222fe3017a4254/design/984f6cd9be7becab.png?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 40,
       "variantes": [
@@ -108,6 +108,10 @@
       "profile_id": "4228797",
       "url_modelo": "https://makerworld.com/es/models/3682345-gta-vi-keychain-collection-collectors-edition?from=search#profileId-4228797",
       "imagen_local": "imagenes/productos/PROD-005_gta-vi-llaveros-coleccion.webp",
+      "imagenes_galeria": [
+        "imagenes/productos/PROD-005_gta-vi-llaveros-coleccion.webp",
+        "imagenes/productos/PROD-005_gta-vi-llaveros-real-02.jpg"
+      ],
       "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US64d18151f258d9/design/b3c389c124dbcd7b.png?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 25,
       "variantes": [
@@ -470,6 +474,45 @@
       "categoria": "Hogar / Accesorios",
       "fuente": "Foto propia (Bua Maker 3D)",
       "imagen_local": "imagenes/productos/PROD-019_joyero.jpg",
+      "precio_base": null,
+      "precio_estado": "pendiente_cotizar",
+      "variantes": [],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-06"
+    },
+    {
+      "id": "PROD-020",
+      "nombre": "Abrelatas de refrescos Lazo",
+      "nombre_original": "Soda Can Opener Bow",
+      "categoria": "Hogar / Accesorios",
+      "autor": "CuteCraft 3D",
+      "fuente": "MakerWorld",
+      "model_id": "2893689",
+      "profile_id": "3233568",
+      "url_modelo": "https://makerworld.com/es/models/2893689-soda-can-opener-bow#profileId-3233568",
+      "imagen_local": "imagenes/productos/PROD-020_abrelatas-refrescos-lazo.webp",
+      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/USa34d7d9abfdb9c/design/82dcb062fa6b9882.jpeg?x-oss-process=image/resize,w_1200/ignore-error,1",
+      "precio_base": null,
+      "precio_estado": "pendiente_cotizar",
+      "variantes": [],
+      "especificaciones_impresion": {
+        "perfil": "0.16mm capa, 2 paredes, 15% de relleno",
+        "tiempo_estimado_min": 31,
+        "peso_estimado_g": 13,
+        "detalle_peso": "11 g + 2 g (AMS)",
+        "material": "PLA"
+      },
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-06"
+    },
+    {
+      "id": "PROD-021",
+      "nombre": "Esferas Kuromi",
+      "categoria": "Decoración / Temporada",
+      "fuente": "Foto propia (Bua Maker 3D)",
+      "imagen_local": "imagenes/productos/PROD-021_esferas-kuromi.jpg",
       "precio_base": null,
       "precio_estado": "pendiente_cotizar",
       "variantes": [],

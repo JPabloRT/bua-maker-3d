@@ -760,6 +760,12 @@ h1, h2, h3, .brand-name {
   align-items: center;
 }
 
+.modal-media {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
 .modal-img-wrap {
   background: #fff;
   border: 2px solid var(--card-border);
@@ -772,6 +778,48 @@ h1, h2, h3, .brand-name {
   width: 100%;
   height: 100%;
   object-fit: contain;
+}
+
+.modal-thumbs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.modal-thumb {
+  width: 64px;
+  height: 64px;
+  padding: 2px;
+  border-radius: 12px;
+  border: 2px solid var(--card-border);
+  background: #fff;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.modal-thumb.active {
+  border-color: var(--ink);
+  box-shadow: 0 3px 0 var(--ink);
+}
+
+.modal-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card-photos {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(255, 253, 249, 0.94);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 2px 9px;
+  font-size: 0.72rem;
+  font-weight: 800;
 }
 
 .modal-body {
