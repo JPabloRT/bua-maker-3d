@@ -58,7 +58,11 @@ const els = {
   quoteWaBtn: document.getElementById("quote-wa-btn"),
   modal: document.getElementById("product-modal"),
   closeModalBtn: document.getElementById("close-modal-btn"),
+  modalImgWrap: document.getElementById("modal-img-wrap"),
   modalImg: document.getElementById("modal-img"),
+  modalPrevBtn: document.getElementById("modal-prev-btn"),
+  modalNextBtn: document.getElementById("modal-next-btn"),
+  modalCounter: document.getElementById("modal-counter"),
   modalThumbs: document.getElementById("modal-thumbs"),
   modalCode: document.getElementById("modal-code"),
   modalTitle: document.getElementById("modal-title"),
@@ -171,18 +175,73 @@ function renderProducts() {
     const card = document.createElement("article");
     card.className = "product-card";
 
-    const imgBtn = document.createElement("button");
-    imgBtn.type = "button";
-    imgBtn.className = "card-img-btn";
     const gallery = Array.isArray(p.imagenes_galeria) && p.imagenes_galeria.length > 1
       ? p.imagenes_galeria
       : null;
+
+    let cardIdx = 0;
+    if (gallery && typeof activeVar.slide === "number") {
+      cardIdx = Math.max(0, Math.min(activeVar.slide, gallery.length - 1));
+    }
+    const initialCardSrc = gallery ? gallery[cardIdx] : p.imagen_local;
+    const hasImage = Boolean(initialCardSrc);
+
+    const imgWrap = document.createElement("div");
+    imgWrap.className = "card-img-wrap";
+
+    const imgBtn = document.createElement("button");
+    imgBtn.type = "button";
+    imgBtn.className = "card-img-btn";
+    const imgInner = hasImage
+      ? `<img src="${initialCardSrc}" alt="${p.nombre}" loading="lazy" />`
+      : `<div class="img-placeholder"><span class="ph-icon">📷</span><span class="ph-label">Foto pendiente</span></div>`;
     imgBtn.innerHTML = `
-      <img src="${p.imagen_local}" alt="${p.nombre}" loading="lazy" />
+      ${imgInner}
       ${p.personalizable ? '<span class="card-pers">Personalizable</span>' : ""}
-      ${gallery ? `<span class="card-photos">📷 ${gallery.length} fotos</span>` : ""}
+      ${gallery ? `<span class="card-photos">📷 ${cardIdx + 1} / ${gallery.length}</span>` : ""}
     `;
-    imgBtn.addEventListener("click", () => openModal(p));
+    imgBtn.addEventListener("click", () => openModal(p, cardIdx));
+    imgWrap.appendChild(imgBtn);
+
+    if (gallery) {
+      const cardImg = imgBtn.querySelector("img");
+      const badge = imgBtn.querySelector(".card-photos");
+      const setCardSlide = (nextIdx) => {
+        cardIdx = (nextIdx + gallery.length) % gallery.length;
+        cardImg.src = gallery[cardIdx];
+        badge.textContent = `📷 ${cardIdx + 1} / ${gallery.length}`;
+      };
+      const prev = document.createElement("button");
+      prev.type = "button";
+      prev.className = "gallery-nav prev";
+      prev.setAttribute("aria-label", "Foto anterior");
+      prev.textContent = "‹";
+      prev.addEventListener("click", (e) => {
+        e.stopPropagation();
+        setCardSlide(cardIdx - 1);
+      });
+
+      const next = document.createElement("button");
+      next.type = "button";
+      next.className = "gallery-nav next";
+      next.setAttribute("aria-label", "Foto siguiente");
+      next.textContent = "›";
+      next.addEventListener("click", (e) => {
+        e.stopPropagation();
+        setCardSlide(cardIdx + 1);
+      });
+
+      let startX = 0;
+      imgWrap.addEventListener("touchstart", (e) => {
+        startX = e.changedTouches[0].clientX;
+      }, { passive: true });
+      imgWrap.addEventListener("touchend", (e) => {
+        const dx = e.changedTouches[0].clientX - startX;
+        if (Math.abs(dx) > 36) setCardSlide(dx < 0 ? cardIdx + 1 : cardIdx - 1);
+      }, { passive: true });
+
+      imgWrap.append(prev, next);
+    }
 
     const body = document.createElement("div");
     body.className = "card-body";
@@ -203,13 +262,14 @@ function renderProducts() {
     body.appendChild(title);
 
     if (p.variantes && p.variantes.length > 1) {
+      const samePrice = new Set(p.variantes.map((v) => v.precio)).size === 1;
       const vGroup = document.createElement("div");
       vGroup.className = "variant-group";
       p.variantes.forEach((v, idx) => {
         const vb = document.createElement("button");
         vb.type = "button";
         vb.className = "variant-btn" + ((state.selectedVariants[p.id] ?? 0) === idx ? " active" : "");
-        vb.textContent = `${v.nombre} (${state.symbol}${v.precio})`;
+        vb.textContent = samePrice ? v.nombre : `${v.nombre} (${state.symbol}${v.precio})`;
         vb.addEventListener("click", () => {
           state.selectedVariants[p.id] = idx;
           renderProducts();
@@ -237,33 +297,66 @@ function renderProducts() {
     foot.appendChild(addBtn);
     body.appendChild(foot);
 
-    card.appendChild(imgBtn);
+    card.appendChild(imgWrap);
     card.appendChild(body);
     els.grid.appendChild(card);
   });
 }
 
-function openModal(product) {
+let modalGallery = [];
+let modalGalleryIndex = 0;
+
+function setModalSlide(idx) {
+  if (!modalGallery.length) return;
+  modalGalleryIndex = (idx + modalGallery.length) % modalGallery.length;
+  els.modalImg.src = modalGallery[modalGalleryIndex];
+  els.modalCounter.textContent = `${modalGalleryIndex + 1} / ${modalGallery.length}`;
+  const thumbs = els.modalThumbs.querySelectorAll(".modal-thumb");
+  thumbs.forEach((el, i) => {
+    const active = i === modalGalleryIndex;
+    el.classList.toggle("active", active);
+    if (active) el.scrollIntoView({ behavior: "smooth", inline: "nearest", block: "nearest" });
+  });
+}
+
+function openModal(product, initialIdx = 0) {
   state.modalProduct = product;
-  const gallery = Array.isArray(product.imagenes_galeria) && product.imagenes_galeria.length > 1
+  modalGallery = Array.isArray(product.imagenes_galeria) && product.imagenes_galeria.length > 1
     ? product.imagenes_galeria
-    : [product.imagen_local];
-  els.modalImg.src = gallery[0];
-  els.modalImg.alt = product.nombre;
+    : (product.imagen_local ? [product.imagen_local] : []);
+  modalGalleryIndex = Math.max(0, Math.min(initialIdx, Math.max(0, modalGallery.length - 1)));
+  const existingPh = els.modalImgWrap.querySelector(".img-placeholder");
+  if (existingPh) existingPh.remove();
+
+  if (modalGallery.length) {
+    els.modalImg.classList.remove("hidden");
+    els.modalImg.src = modalGallery[modalGalleryIndex];
+    els.modalImg.alt = product.nombre;
+  } else {
+    els.modalImg.classList.add("hidden");
+    els.modalImg.removeAttribute("src");
+    const ph = document.createElement("div");
+    ph.className = "img-placeholder";
+    ph.innerHTML = '<span class="ph-icon">📷</span><span class="ph-label">Foto pendiente</span>';
+    els.modalImgWrap.prepend(ph);
+  }
   els.modalThumbs.innerHTML = "";
-  if (gallery.length > 1) {
-    gallery.forEach((src, idx) => {
+
+  const hasMulti = modalGallery.length > 1;
+  els.modalPrevBtn.classList.toggle("hidden", !hasMulti);
+  els.modalNextBtn.classList.toggle("hidden", !hasMulti);
+  els.modalCounter.classList.toggle("hidden", !hasMulti);
+
+  if (hasMulti) {
+    modalGallery.forEach((src, idx) => {
       const tb = document.createElement("button");
       tb.type = "button";
-      tb.className = "modal-thumb" + (idx === 0 ? " active" : "");
+      tb.className = "modal-thumb" + (idx === modalGalleryIndex ? " active" : "");
       tb.innerHTML = `<img src="${src}" alt="${product.nombre} (${idx + 1})" />`;
-      tb.addEventListener("click", () => {
-        els.modalImg.src = src;
-        els.modalThumbs.querySelectorAll(".modal-thumb").forEach((el) => el.classList.remove("active"));
-        tb.classList.add("active");
-      });
+      tb.addEventListener("click", () => setModalSlide(idx));
       els.modalThumbs.appendChild(tb);
     });
+    els.modalCounter.textContent = `${modalGalleryIndex + 1} / ${modalGallery.length}`;
     els.modalThumbs.classList.remove("hidden");
   } else {
     els.modalThumbs.classList.add("hidden");
@@ -292,13 +385,17 @@ function renderModalVariantState() {
   els.modalVariants.innerHTML = "";
 
   if (p.variantes && p.variantes.length > 1) {
+    const samePrice = new Set(p.variantes.map((v) => v.precio)).size === 1;
     p.variantes.forEach((v, idx) => {
       const vb = document.createElement("button");
       vb.type = "button";
       vb.className = "variant-btn" + ((state.selectedVariants[p.id] ?? 0) === idx ? " active" : "");
-      vb.textContent = `${v.nombre} — ${state.symbol}${v.precio}`;
+      vb.textContent = samePrice ? v.nombre : `${v.nombre} — ${state.symbol}${v.precio}`;
       vb.addEventListener("click", () => {
         state.selectedVariants[p.id] = idx;
+        if (typeof v.slide === "number" && modalGallery.length > 1) {
+          setModalSlide(v.slide);
+        }
         renderModalVariantState();
         renderProducts();
       });
@@ -367,8 +464,9 @@ function renderCart() {
     const varTxt = item.variante !== "Estándar" ? ` · ${item.variante}` : "";
     const unitTxt = item.precio === null || item.precio === undefined ? "Por cotizar" : `${state.symbol}${item.precio} c/u`;
     const subTxt = item.precio === null || item.precio === undefined ? "Por cotizar" : `${state.symbol}${item.precio * item.qty}`;
+    const thumbSrc = item.imagen || state.config?.negocio?.logo_local || "";
     row.innerHTML = `
-      <img src="${item.imagen}" alt="${item.nombre}" />
+      <img src="${thumbSrc}" alt="${item.nombre}" />
       <div class="cart-row-info">
         <span class="cart-row-code">${item.id}${varTxt}</span>
         <div class="cart-row-title">${item.nombre}</div>
@@ -429,8 +527,9 @@ function openTicketModal() {
     const isUnpriced = item.precio === null || item.precio === undefined;
     const qtyTxt = isUnpriced ? `Cantidad: ${item.qty} · Por cotizar` : `Cantidad: ${item.qty} × ${state.symbol}${item.precio}`;
     const subTxt = isUnpriced ? "Por cotizar" : `${state.symbol}${item.precio * item.qty}`;
+    const thumbSrc = item.imagen || state.config?.negocio?.logo_local || "";
     card.innerHTML = `
-      <img src="${item.imagen}" alt="${item.nombre}" />
+      <img src="${thumbSrc}" alt="${item.nombre}" />
       <div class="ticket-item-body">
         <div class="ticket-item-top">
           <span class="code-pill">${item.id}</span>
@@ -590,6 +689,22 @@ els.openCartBtn.addEventListener("click", () => toggleCart(true));
 els.closeCartBtn.addEventListener("click", () => toggleCart(false));
 els.cartBackdrop.addEventListener("click", () => toggleCart(false));
 els.closeModalBtn.addEventListener("click", closeModal);
+els.modalPrevBtn.addEventListener("click", () => setModalSlide(modalGalleryIndex - 1));
+els.modalNextBtn.addEventListener("click", () => setModalSlide(modalGalleryIndex + 1));
+let modalTouchStartX = 0;
+els.modalImgWrap.addEventListener("touchstart", (e) => {
+  modalTouchStartX = e.changedTouches[0].clientX;
+}, { passive: true });
+els.modalImgWrap.addEventListener("touchend", (e) => {
+  if (modalGallery.length <= 1) return;
+  const dx = e.changedTouches[0].clientX - modalTouchStartX;
+  if (Math.abs(dx) > 36) setModalSlide(dx < 0 ? modalGalleryIndex + 1 : modalGalleryIndex - 1);
+}, { passive: true });
+document.addEventListener("keydown", (e) => {
+  if (els.modal.classList.contains("hidden") || modalGallery.length <= 1) return;
+  if (e.key === "ArrowLeft") setModalSlide(modalGalleryIndex - 1);
+  if (e.key === "ArrowRight") setModalSlide(modalGalleryIndex + 1);
+});
 els.modal.addEventListener("click", (e) => {
   if (e.target === els.modal) closeModal();
 });

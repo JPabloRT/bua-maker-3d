@@ -119,8 +119,11 @@
       <button id="close-modal-btn" class="close-btn" type="button" aria-label="Cerrar">✕</button>
       <div class="modal-grid">
         <div class="modal-media">
-          <div class="modal-img-wrap">
+          <div id="modal-img-wrap" class="modal-img-wrap">
             <img id="modal-img" src="" alt="" />
+            <button id="modal-prev-btn" class="gallery-nav prev hidden" type="button" aria-label="Foto anterior">‹</button>
+            <button id="modal-next-btn" class="gallery-nav next hidden" type="button" aria-label="Foto siguiente">›</button>
+            <span id="modal-counter" class="gallery-counter hidden">1 / 1</span>
           </div>
           <div id="modal-thumbs" class="modal-thumbs hidden"></div>
         </div>

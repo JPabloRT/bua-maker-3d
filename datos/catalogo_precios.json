@@ -3,15 +3,8 @@
     {
       "id": "PROD-001",
       "nombre": "Perro Border Collie Tejido",
-      "nombre_original": "Knitted Border Collie Dog",
       "categoria": "Figuras / Decoración",
-      "autor": "Smoggy3D",
-      "fuente": "MakerWorld",
-      "model_id": "3037831",
-      "profile_id": "3416518",
-      "url_modelo": "https://makerworld.com/es/models/3037831-knitted-border-collie-dog?from=search#profileId-3416518",
       "imagen_local": "imagenes/productos/PROD-001_perro-border-collie-tejido.webp",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/USaae555772dfa1c/design/6719fa7950f80f28.jpg?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 150,
       "variantes": [
         {
@@ -26,15 +19,8 @@
     {
       "id": "PROD-002",
       "nombre": "Llavero de Música con Foto Personalizable - Spotify y NFC",
-      "nombre_original": "Customizable Music Photo Keychain - Spotify & NFC",
       "categoria": "Llaveros / Personalizados",
-      "autor": "BK-Projects",
-      "fuente": "MakerWorld",
-      "model_id": "2349093",
-      "profile_id": "2568915",
-      "url_modelo": "https://makerworld.com/es/models/2349093-customizable-music-photo-keychain-spotify-nfc?from=search#profileId-2568915",
       "imagen_local": "imagenes/productos/PROD-002_llavero-musica-foto-spotify-nfc.webp",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US1177a5dd52728b/design/57c3fbde39d71d11.jpg?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 20,
       "variantes": [
         {
@@ -54,15 +40,8 @@
     {
       "id": "PROD-003",
       "nombre": "Estrella de Mar Traviesa! – Fidget con Chasquido",
-      "nombre_original": "Cheeky Starfish Clicker Fidget",
       "categoria": "Fidgets / Juguetes",
-      "autor": "Lord Bucko",
-      "fuente": "MakerWorld",
-      "model_id": "3316581",
-      "profile_id": "3765709",
-      "url_modelo": "https://makerworld.com/es/models/3316581-cheeky-starfish-clicker-fidget?from=search#profileId-3765709",
       "imagen_local": "imagenes/productos/PROD-003_estrella-mar-traviesa-fidget.jpg",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US222fe3017a4254/design/984f6cd9be7becab.png?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 40,
       "variantes": [
         {
@@ -77,15 +56,8 @@
     {
       "id": "PROD-004",
       "nombre": "CLICKER DE PAPAS FRITAS",
-      "nombre_original": "French Fries Clicker",
       "categoria": "Fidgets / Juguetes",
-      "autor": "AstroDex",
-      "fuente": "MakerWorld",
-      "model_id": "2383344",
-      "profile_id": "2610133",
-      "url_modelo": "https://makerworld.com/es/models/2383344-french-fries-clicker#profileId-2610133",
       "imagen_local": "imagenes/productos/PROD-004_clicker-papas-fritas.webp",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US567d22353801e9/design/9dbb8c823d7dffb3.png?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 25,
       "variantes": [
         {
@@ -100,20 +72,13 @@
     {
       "id": "PROD-005",
       "nombre": "GTA VI - Colección de Llaveros Edición de Coleccionista",
-      "nombre_original": "GTA VI Keychain Collection Collector's Edition",
       "categoria": "Llaveros / Coleccionables",
-      "autor": "Poneko 3D",
-      "fuente": "MakerWorld",
-      "model_id": "3682345",
-      "profile_id": "4228797",
-      "url_modelo": "https://makerworld.com/es/models/3682345-gta-vi-keychain-collection-collectors-edition?from=search#profileId-4228797",
       "imagen_local": "imagenes/productos/PROD-005_gta-vi-llaveros-coleccion.webp",
       "imagenes_galeria": [
         "imagenes/productos/PROD-005_gta-vi-llaveros-coleccion.webp",
         "imagenes/productos/PROD-005_gta-vi-llaveros-real-02.jpg",
         "imagenes/productos/PROD-005_gta-vi-llaveros-real-03.jpg"
       ],
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US64d18151f258d9/design/b3c389c124dbcd7b.png?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 25,
       "variantes": [
         {
@@ -128,15 +93,8 @@
     {
       "id": "PROD-006",
       "nombre": "Porta Bálsamo Labial Florecitas",
-      "nombre_original": "Little Flower Mother's Day Lipstick Balm Holder",
       "categoria": "Accesorios / Regalos",
-      "autor": "Ana Teodoro :p",
-      "fuente": "MakerWorld",
-      "model_id": "2706365",
-      "profile_id": "2999389",
-      "url_modelo": "https://makerworld.com/es/models/2706365-little-flower-mother-s-day-lipstick-balm-holder?from=search#profileId-2999389",
       "imagen_local": "imagenes/productos/PROD-006_porta-balsamo-florecitas.jpg",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US23a8a1f23a9c84/design/8546f96ed132b6bf.jpg?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 40,
       "variantes": [
         {
@@ -151,15 +109,8 @@
     {
       "id": "PROD-007",
       "nombre": "Llavero antiestrés - clicker - cola - nueve botellas",
-      "nombre_original": "Keychain Fidget Toy Clicker Cola Nine Bottles",
       "categoria": "Llaveros / Fidgets",
-      "autor": "QiNuoDIY",
-      "fuente": "MakerWorld",
-      "model_id": "3128631",
-      "profile_id": "3560959",
-      "url_modelo": "https://makerworld.com/es/models/3128631-keychain-fidget-toy-clicker-cola-nine-bottles#profileId-3560959",
       "imagen_local": "imagenes/productos/PROD-007_llavero-clicker-cola-botellas.webp",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US5b5eeb9ba94cfc/design/06255a19efeb5a8e.gif?x-oss-process=image/resize,w_1000/format,webp",
       "precio_base": 30,
       "variantes": [
         {
@@ -174,15 +125,8 @@
     {
       "id": "PROD-008",
       "nombre": "Juguete antiestrés de interruptor de tecla Nube",
-      "nombre_original": "Key Switch Fidget Toy Cloud",
       "categoria": "Fidgets / Juguetes",
-      "autor": "holyravioli",
-      "fuente": "MakerWorld",
-      "model_id": "2522733",
-      "profile_id": "2775508",
-      "url_modelo": "https://makerworld.com/es/models/2522733-key-switch-fidget-toy-cloud?from=search#profileId-2775508",
       "imagen_local": "imagenes/productos/PROD-008_fidget-interruptor-nube.jpg",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US5f8aaa05d03021/design/dd8d356e8b6b0dcc.png?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 25,
       "variantes": [
         {
@@ -197,15 +141,8 @@
     {
       "id": "PROD-009",
       "nombre": "Juguete cubo antiestrés: angular",
-      "nombre_original": "Fidget Cube Toy - Angled",
       "categoria": "Fidgets / Juguetes",
-      "autor": "Austin Vojta",
-      "fuente": "MakerWorld",
-      "model_id": "65426",
-      "profile_id": "68764",
-      "url_modelo": "https://makerworld.com/es/models/65426-fidget-cube-toy-angled?from=search#profileId-68764",
       "imagen_local": "imagenes/productos/PROD-009_cubo-antiestres-angular.webp",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US9a6f7ab9cda059/design/2025-09-11_7ae60a50cbf4a8.png?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 40,
       "variantes": [
         {
@@ -220,15 +157,8 @@
     {
       "id": "PROD-010",
       "nombre": "mini estrella antiestrés",
-      "nombre_original": "Mini Star Fidget",
       "categoria": "Fidgets / Juguetes",
-      "autor": "ryder1128",
-      "fuente": "MakerWorld",
-      "model_id": "2518106",
-      "profile_id": "2769951",
-      "url_modelo": "https://makerworld.com/es/models/2518106-mini-star-fidget?from=search#profileId-2769951",
       "imagen_local": "imagenes/productos/PROD-010_mini-estrella-antiestres.webp",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US91341f3737f500/design/f38409ddacbc911b.webp?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 30,
       "variantes": [
         {
@@ -243,15 +173,8 @@
     {
       "id": "PROD-011",
       "nombre": "Clicker de Taza de Chocolate Caliente – Juguete Fidget Mecánico",
-      "nombre_original": "Hot Cocoa Mug Clicker Mechanical Fidget Toy",
       "categoria": "Fidgets / Juguetes",
-      "autor": "Layeroop",
-      "fuente": "MakerWorld",
-      "model_id": "3485407",
-      "profile_id": "3980072",
-      "url_modelo": "https://makerworld.com/es/models/3485407-hot-cocoa-mug-clicker-mechanical-fidget-toy?from=search#profileId-3980072",
       "imagen_local": "imagenes/productos/PROD-011_clicker-taza-chocolate-caliente.webp",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US1d7012588758e9/design/4d26f0a9b7f32a01.png?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 30,
       "variantes": [
         {
@@ -266,15 +189,8 @@
     {
       "id": "PROD-012",
       "nombre": "Disfraz de árbol de Navidad de Pikachu",
-      "nombre_original": "Pikachu Christmas Tree Costume (Fully Disassembled)",
       "categoria": "Figuras / Temporada",
-      "autor": "嘎嘎",
-      "fuente": "MakerWorld",
-      "model_id": "2094499",
-      "profile_id": "2264472",
-      "url_modelo": "https://makerworld.com/es/models/2094499-pikachu-christmas-tree-costume-fully-disassembled?from=search#profileId-2264472",
       "imagen_local": "imagenes/productos/PROD-012_pikachu-arbol-navidad.webp",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US937bf09a595b47/design/2025-12-08_9f6f8666d4ade8.jpg?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 150,
       "variantes": [
         {
@@ -288,36 +204,12 @@
     },
     {
       "id": "PROD-013",
-      "nombre": "Almohadilla antiestrés de malla flexible (Impresión en su lugar)",
-      "nombre_original": "Flexible Mesh Fidget Pad (Print-in-Place)",
+      "nombre": "Almohadilla antiestrés de malla flexible",
       "categoria": "Fidgets / Juguetes",
-      "autor": "Creonic Lab",
-      "fuente": "MakerWorld",
-      "model_id": "2629018",
-      "profile_id": "2915738",
-      "url_modelo": "https://makerworld.com/es/models/2629018-flexible-mesh-fidget-pad-print-in-place?from=search#profileId-2915738",
       "imagen_local": "imagenes/productos/PROD-013_almohadilla-malla-flexible.webp",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US46689f00d95cea/design/2bf4375af434201f.png?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": null,
       "precio_estado": "pendiente_cotizar",
       "variantes": [],
-      "especificaciones_impresion": {
-        "perfil": "Tamaño pequeño - 68x68x3.6 mm",
-        "tiempo_estimado_min": 38,
-        "peso_estimado_g": 9,
-        "material": "PLA",
-        "boquilla": "0.4mm",
-        "otros_perfiles_visibles": [
-          {
-            "nombre": "Tamaño mediano - 140x140x3.7 mm",
-            "tiempo_estimado": "2.7 h"
-          },
-          {
-            "nombre": "Tamaño Grande - 173x173x3.7 mm",
-            "tiempo_estimado": "4.8 h"
-          }
-        ]
-      },
       "personalizable": false,
       "activo_tienda_online": true,
       "fecha_registro": "2026-12-01"
@@ -325,32 +217,11 @@
     {
       "id": "PROD-014",
       "nombre": "Adornos para árbol de Navidad | 12 diseños",
-      "nombre_original": "Christmas Tree Ornaments | 12 Designs",
       "categoria": "Decoración / Temporada",
-      "autor": "Nonita",
-      "fuente": "MakerWorld",
-      "model_id": "3495260",
-      "profile_id": "3992254",
-      "url_modelo": "https://makerworld.com/es/models/3495260-christmas-tree-ornaments-12-designs#profileId-3992254",
       "imagen_local": "imagenes/productos/PROD-014_adornos-arbol-navidad-12-disenos.webp",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US721c1f3e47920d/design/8d7890cba997c72b.png?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": null,
       "precio_estado": "pendiente_cotizar",
       "variantes": [],
-      "especificaciones_impresion": {
-        "perfil": "0.2mm capa, 2 paredes, 15% de relleno (12 diseños en 1 placa)",
-        "tiempo_estimado": "1.7 h",
-        "peso_estimado_g": 40,
-        "detalle_peso": "29 g + 11 g (bicolor)",
-        "material": "PLA",
-        "boquilla": "0.4mm",
-        "otros_perfiles_visibles": [
-          {
-            "nombre": "3 mm y pausa para cambio de color 0.2mm capa, 2 paredes, 15% de relleno",
-            "tiempo_estimado": "1.9 h"
-          }
-        ]
-      },
       "personalizable": false,
       "activo_tienda_online": true,
       "fecha_registro": "2026-12-01"
@@ -358,35 +229,11 @@
     {
       "id": "PROD-015",
       "nombre": "Tejido Satisfactorio",
-      "nombre_original": "Satisfying Fabric",
       "categoria": "Fidgets / Juguetes",
-      "autor": "Caleb Wride",
-      "fuente": "MakerWorld",
-      "model_id": "961340",
-      "profile_id": "931338",
-      "url_modelo": "https://makerworld.com/es/models/961340-satisfying-fabric?from=recommend#profileId-931338",
       "imagen_local": "imagenes/productos/PROD-015_tejido-satisfactorio.webp",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US51fde9c5da3b00/design/2025-01-06_f47e2eda8f29f.jpg?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": null,
       "precio_estado": "pendiente_cotizar",
       "variantes": [],
-      "especificaciones_impresion": {
-        "perfil": "0,1 mm de capa, 2 paredes, 15% de relleno",
-        "tiempo_estimado": "4.7 h",
-        "peso_estimado_g": 48,
-        "material": "PLA",
-        "boquilla": "0.4mm",
-        "otros_perfiles_visibles": [
-          {
-            "nombre": "Versión de prueba más pequeña",
-            "tiempo_estimado": "1.1 h"
-          },
-          {
-            "nombre": "Tamaño Mediano (100mm)",
-            "tiempo_estimado": "2.6 h"
-          }
-        ]
-      },
       "personalizable": false,
       "activo_tienda_online": true,
       "fecha_registro": "2026-12-01"
@@ -394,15 +241,8 @@
     {
       "id": "PROD-016",
       "nombre": "Mini clip para bolsas | Clip sellador de bolsas | Clip para bolsas de snacks",
-      "nombre_original": "Mini Bag Clip | Bag Sealing Clip | Snack Bag Clip",
       "categoria": "Hogar / Accesorios",
-      "autor": "yekta",
-      "fuente": "MakerWorld",
-      "model_id": "2346974",
-      "profile_id": "2566192",
-      "url_modelo": "https://makerworld.com/es/models/2346974-mini-bag-clip-bag-sealing-clip-snack-bag-clip?from=search#profileId-2566192",
       "imagen_local": "imagenes/productos/PROD-016_mini-clip-bolsas.webp",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/USd2ad5648f0ed6c/design/90e8ad5362218437.jpg?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": 3,
       "variantes": [
         {
@@ -420,51 +260,43 @@
     },
     {
       "id": "PROD-017",
-      "nombre": "Esferas Hello Kitty Personalizadas",
+      "nombre": "Esferas Navideñas Personalizadas",
       "categoria": "Decoración / Temporada",
-      "fuente": "Foto propia (Bua Maker 3D)",
       "imagen_local": "imagenes/productos/PROD-017_esferas-hello-kitty-personalizadas.webp",
-      "precio_base": null,
-      "precio_estado": "pendiente_cotizar",
-      "variantes": [],
+      "imagenes_galeria": [
+        "imagenes/productos/PROD-017_esferas-hello-kitty-personalizadas.webp",
+        "imagenes/productos/PROD-017_esferas-navidad-02-bolsitas.jpg",
+        "imagenes/productos/PROD-017_esferas-navidad-03-kuromi.jpg",
+        "imagenes/productos/PROD-017_esferas-navidad-04-hello-kitty.jpg",
+        "imagenes/productos/PROD-017_esferas-navidad-05-pompompurin.jpg",
+        "imagenes/productos/PROD-017_esferas-navidad-06-cinnamoroll.jpg",
+        "imagenes/productos/PROD-017_esferas-navidad-07-grinch-jengibre.jpg",
+        "imagenes/productos/PROD-017_esferas-navidad-08-varios.jpg"
+      ],
+      "precio_base": 40,
+      "variantes": [
+        {
+          "nombre": "1 pieza",
+          "precio": 40
+        },
+        {
+          "nombre": "Docena (12 piezas)",
+          "precio": 380
+        }
+      ],
       "personalizable": true,
-      "notas_personalizacion": "Esfera navideña Hello Kitty personalizable.",
+      "notas_personalizacion": "Variedad de diseños navideños (Hello Kitty, Kuromi, Cinnamoroll, Pompompurin, Grinch, Pino, Muñeco de Nieve, Reno y más).",
       "activo_tienda_online": true,
       "fecha_registro": "2026-12-06"
     },
     {
       "id": "PROD-018",
       "nombre": "Colección de anillos giratorios",
-      "nombre_original": "Fidget Spinner Ring Collection",
       "categoria": "Fidgets / Accesorios",
-      "autor": "bradpaiva",
-      "fuente": "MakerWorld",
-      "model_id": "1031049",
-      "profile_id": "1013906",
-      "url_modelo": "https://makerworld.com/es/models/1031049-fidget-spinner-ring-collection?from=search#profileId-1013906",
       "imagen_local": "imagenes/productos/PROD-018_coleccion-anillos-giratorios.webp",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/US97ffbf58845ee1/design/2025-01-23_aa1721785fcf.jpg?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": null,
       "precio_estado": "pendiente_cotizar",
       "variantes": [],
-      "especificaciones_impresion": {
-        "perfil": "Sirius (11 placas)",
-        "tiempo_estimado": "2.9 h",
-        "peso_estimado_g": 32,
-        "detalle_peso": "12 g + 20 g (bicolor)",
-        "material": "PLA",
-        "boquilla": "0.4mm",
-        "otros_perfiles_visibles": [
-          {
-            "nombre": "Polaris A1 (11 placas)",
-            "tiempo_estimado": "3.5 h"
-          },
-          {
-            "nombre": "Rigel (11 placas)",
-            "tiempo_estimado": "2.8 h"
-          }
-        ]
-      },
       "personalizable": false,
       "activo_tienda_online": true,
       "fecha_registro": "2026-12-06"
@@ -473,7 +305,6 @@
       "id": "PROD-019",
       "nombre": "Joyero / Exhibidor de Llaveros y Pulseras (2 niveles)",
       "categoria": "Hogar / Accesorios",
-      "fuente": "Foto propia (Bua Maker 3D)",
       "imagen_local": "imagenes/productos/PROD-019_joyero.jpg",
       "precio_base": null,
       "precio_estado": "pendiente_cotizar",
@@ -485,25 +316,11 @@
     {
       "id": "PROD-020",
       "nombre": "Abrelatas de refrescos Lazo",
-      "nombre_original": "Soda Can Opener Bow",
       "categoria": "Hogar / Accesorios",
-      "autor": "CuteCraft 3D",
-      "fuente": "MakerWorld",
-      "model_id": "2893689",
-      "profile_id": "3233568",
-      "url_modelo": "https://makerworld.com/es/models/2893689-soda-can-opener-bow#profileId-3233568",
       "imagen_local": "imagenes/productos/PROD-020_abrelatas-refrescos-lazo.webp",
-      "imagen_url": "https://makerworld.bblmw.com/makerworld/model/USa34d7d9abfdb9c/design/82dcb062fa6b9882.jpeg?x-oss-process=image/resize,w_1200/ignore-error,1",
       "precio_base": null,
       "precio_estado": "pendiente_cotizar",
       "variantes": [],
-      "especificaciones_impresion": {
-        "perfil": "0.16mm capa, 2 paredes, 15% de relleno",
-        "tiempo_estimado_min": 31,
-        "peso_estimado_g": 13,
-        "detalle_peso": "11 g + 2 g (AMS)",
-        "material": "PLA"
-      },
       "personalizable": false,
       "activo_tienda_online": true,
       "fecha_registro": "2026-12-06"
@@ -512,11 +329,18 @@
       "id": "PROD-021",
       "nombre": "Esferas Kuromi",
       "categoria": "Decoración / Temporada",
-      "fuente": "Foto propia (Bua Maker 3D)",
       "imagen_local": "imagenes/productos/PROD-021_esferas-kuromi.jpg",
-      "precio_base": null,
-      "precio_estado": "pendiente_cotizar",
-      "variantes": [],
+      "precio_base": 40,
+      "variantes": [
+        {
+          "nombre": "1 pieza",
+          "precio": 40
+        },
+        {
+          "nombre": "Docena (12 piezas)",
+          "precio": 380
+        }
+      ],
       "personalizable": false,
       "activo_tienda_online": true,
       "fecha_registro": "2026-12-06"
@@ -525,7 +349,6 @@
       "id": "PROD-022",
       "nombre": "Santa Claus Bordado",
       "categoria": "Figuras / Temporada",
-      "fuente": "Foto propia (Bua Maker 3D)",
       "imagen_local": "imagenes/productos/PROD-022_santa-claus-bordado.jpg",
       "precio_base": null,
       "precio_estado": "pendiente_cotizar",
@@ -533,6 +356,244 @@
       "personalizable": false,
       "activo_tienda_online": true,
       "fecha_registro": "2026-12-06"
+    },
+    {
+      "id": "PROD-023",
+      "nombre": "Llavero Broma. Repuestos del cuerpo humano",
+      "categoria": "Llaveros / Regalos",
+      "imagen_local": "imagenes/productos/PROD-023_repuestos-01-columna-muela.jpg",
+      "imagenes_galeria": [
+        "imagenes/productos/PROD-023_repuestos-01-columna-muela.jpg",
+        "imagenes/productos/PROD-023_repuestos-02-corazon.jpg",
+        "imagenes/productos/PROD-023_repuestos-03-rodilla.jpg",
+        "imagenes/productos/PROD-023_repuestos-04-cadera.jpg",
+        "imagenes/productos/PROD-023_repuestos-05-tornillo.jpg",
+        "imagenes/productos/PROD-023_repuestos-06-cerebro.jpg",
+        "imagenes/productos/PROD-023_repuestos-07-pulmones.jpg"
+      ],
+      "precio_base": 45,
+      "variantes": [
+        {
+          "nombre": "Columna",
+          "precio": 45,
+          "slide": 0
+        },
+        {
+          "nombre": "Muela",
+          "precio": 45,
+          "slide": 0
+        },
+        {
+          "nombre": "Corazón",
+          "precio": 45,
+          "slide": 1
+        },
+        {
+          "nombre": "Rodilla",
+          "precio": 45,
+          "slide": 2
+        },
+        {
+          "nombre": "Cadera",
+          "precio": 45,
+          "slide": 3
+        },
+        {
+          "nombre": "El Tornillo que te falta",
+          "precio": 45,
+          "slide": 4
+        },
+        {
+          "nombre": "Cerebro",
+          "precio": 45,
+          "slide": 5
+        },
+        {
+          "nombre": "Pulmones",
+          "precio": 45,
+          "slide": 6
+        }
+      ],
+      "personalizable": false,
+      "notas_personalizacion": "Modelos (+30): Columna, Muela, Corazón, Rodilla, Cadera, El Tornillo que te falta, Cerebro y Pulmones.",
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-25"
+    },
+    {
+      "id": "PROD-024",
+      "nombre": "Pendientes de Navidad del Grinch",
+      "categoria": "Accesorios / Temporada",
+      "imagen_local": "imagenes/productos/PROD-024_pendientes-navidad-grinch.webp",
+      "precio_base": 100,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 100
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-25"
+    },
+    {
+      "id": "PROD-025",
+      "nombre": "Grinch Navideño",
+      "categoria": "Figuras / Temporada",
+      "imagen_local": "imagenes/productos/PROD-025_grinch-navideno.webp",
+      "precio_base": 75,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 75
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-25"
+    },
+    {
+      "id": "PROD-026",
+      "nombre": "Llavero Clicker Calcetín Navideño",
+      "categoria": "Llaveros / Fidgets",
+      "imagen_local": "imagenes/productos/PROD-026_llavero-clicker-calcetin-navideno.webp",
+      "precio_base": 40,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 40
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-25"
+    },
+    {
+      "id": "PROD-027",
+      "nombre": "Colgante de Hello Kitty para Mochila o Adorno",
+      "categoria": "Accesorios / Temporada",
+      "imagen_local": "imagenes/productos/PROD-027_colgante-hello-kitty-mochila.webp",
+      "precio_base": 89,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 89
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-25"
+    },
+    {
+      "id": "PROD-028",
+      "nombre": "Godzilla con Ojos Móviles",
+      "categoria": "Figuras / Coleccionables",
+      "imagen_local": "imagenes/productos/PROD-028_godzilla-ojos-moviles.webp",
+      "precio_base": 100,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 100
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-25"
+    },
+    {
+      "id": "PROD-029",
+      "nombre": "Clicker Árbol de Navidad en Chimenea",
+      "categoria": "Fidgets / Temporada",
+      "imagen_local": "imagenes/productos/PROD-029_clicker-arbol-chimenea.webp",
+      "precio_base": 40,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 40
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-25"
+    },
+    {
+      "id": "PROD-030",
+      "nombre": "Bota Porta Lata / Vaso Grande",
+      "categoria": "Hogar / Accesorios",
+      "imagen_local": "imagenes/productos/PROD-030_bota-porta-lata.webp",
+      "precio_base": 250,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 250
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-25"
+    },
+    {
+      "id": "PROD-031",
+      "nombre": "Clicker Pollito Bebé",
+      "categoria": "Fidgets / Juguetes",
+      "imagen_local": "imagenes/productos/PROD-031_clicker-pollito-bebe.webp",
+      "precio_base": 30,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 30
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-25"
+    },
+    {
+      "id": "PROD-032",
+      "nombre": "Gatito Esqueleto Articulado",
+      "categoria": "Figuras / Fidgets",
+      "imagen_local": "imagenes/productos/PROD-032_gatito-esqueleto-articulado.webp",
+      "precio_base": 35,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 35
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-25"
+    },
+    {
+      "id": "PROD-033",
+      "nombre": "Llavero Medusa Articulada",
+      "categoria": "Llaveros / Fidgets",
+      "imagen_local": "imagenes/productos/PROD-033_llavero-medusa-articulada.webp",
+      "precio_base": 35,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 35
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-25"
+    },
+    {
+      "id": "PROD-034",
+      "nombre": "Clicker Santa Claus en Chimenea",
+      "categoria": "Fidgets / Temporada",
+      "imagen_local": "imagenes/productos/PROD-034_clicker-santa-chimenea.webp",
+      "precio_base": 40,
+      "variantes": [
+        {
+          "nombre": "Estándar",
+          "precio": 40
+        }
+      ],
+      "personalizable": false,
+      "activo_tienda_online": true,
+      "fecha_registro": "2026-12-25"
     }
   ]
 }
